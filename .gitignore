@@ -1,0 +1,21 @@
+# Go
+*.exe
+*.test
+*.out
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+storage
+
+config
